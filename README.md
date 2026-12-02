@@ -1,4 +1,4 @@
-# Zeron Plus
+# Zeron v2 Plus
 
 A Zeron 0.3.21 template: Zeron v2 (the single-page layout) with two additions.
 
@@ -7,12 +7,12 @@ A Zeron 0.3.21 template: Zeron v2 (the single-page layout) with two additions.
 
 ## Install
 
-In Zeron (0.3.21), open Settings → Templates → Install Template, paste `https://github.com/faiyamm/zeron-plus`, and allow it. Zeron fetches the signed `zeron-plus.zeron-template` from this repo's latest release, and later versions from new releases.
+In Zeron (0.3.21), open Settings → Templates → Install Template, paste `https://github.com/faiyamm/zeron-v2-plus`, and allow it. Zeron fetches the signed `zeron-v2-plus.zeron-template` from this repo's latest release, and later versions from new releases.
 
-You can also download that file from [Releases](https://github.com/faiyamm/zeron-plus/releases) and choose it in the same dialog.
+You can also download that file from [Releases](https://github.com/faiyamm/zeron-v2-plus/releases) and choose it in the same dialog.
 
-![Zeron Plus](preview.png)
+![Zeron v2 Plus](preview.png)
 
 ## License
 
-MIT. Zeron Plus is made of Zeron's own interface files with changes, under Zeron's MIT license (see `LICENSE`).
+MIT. Zeron v2 Plus is made of Zeron's own interface files with changes, under Zeron's MIT license (see `LICENSE`).
