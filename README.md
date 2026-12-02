@@ -1,10 +1,9 @@
 # Zeron Plus
 
-A Zeron 0.3.21 template: Zeron v2 (the single-page layout) with three additions.
+A Zeron 0.3.21 template: Zeron v2 (the single-page layout) with two additions.
 
 - A docked session details card (where the chat runs, its project's actions, running servers, side chats and subagents), beside the transcript when there's room, floating over it when there isn't.
 - A message rail: a tick per prompt at the transcript's left, a preview on hover, a click jumps to the prompt.
-- Zeron 0.2.138's accent swatches in Settings → Appearance.
 
 ## Install
 
