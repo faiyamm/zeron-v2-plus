@@ -1,7 +1,7 @@
 {
   "id": "zeron-plus",
   "name": "Zeron Plus",
-  "description": "Zeron v2 with a docked session details card, a message rail and 0.2.138's accent swatches.",
+  "description": "Zeron v2 with a docked session details card and a message rail.",
   "author": "faiyamm",
   "version": "1.0.0",
   "zeron_version": "0.3.21"
